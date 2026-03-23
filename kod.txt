@@ -1,0 +1,56 @@
+for bina in kampus:
+    for kat in bina:
+        for sınıf in kat:
+            for masa in sınıf :
+                for ogr in masa:
+                    print(ogr['isim'])
+
+
+
+
+kampüs=[[[[[{'isim':'batu',
+        'yas':'26',
+        'adres':'istanbul'},
+
+
+    {'isim': 'elif',
+     'yas': '20',
+     'adres':'sivas' },
+
+
+       {'isim':'banu',
+        'yas':'20',
+        'adres':'kücükcekmece'},
+       ]]]]]
+
+
+
+for bina in kampüs:
+    for kat in bina:
+        for sınıf in kat:
+            for masa in sınıf :
+                for ogr in masa:
+                    print(ogr['isim'])
+
+
+
+
+
+sayac=0
+for bina in kampüs:
+    for kat in bina:
+        for sınıf in kat:
+            for masa in sınıf :
+                for ogr in masa:
+                    print(ogr['isim'])
+                    sayac+=1
+
+
+ print(sayac)
+
+
+
+
+
+
+ROZYMURADOVA
